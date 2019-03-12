@@ -54,4 +54,47 @@ Following the GEMS header is the first individual gem item. Gem items are format
 | Y position | Unsigned short (2 bytes) |
 | Flags | Unsigned short (2 bytes) |
 
-TODO: Write more about flags
+### Gem Flags
+At present, there aren't any flag values for gems.
+
+
+# PTRL Section
+The PTRL section contains a list of the Patrol Guards in the level.
+
+PTRL section header:
+
+| Data | Type/Length |
+| ---- | ----------- |
+| Section marker "PTRL" | 4-character string |
+| Number of guards | Unsigned int (4 bytes) |
+
+## Per-Guard data
+Following the PTRL header is the first individual guard item. Guard items are formatted as follows:
+| Data | Type/Length |
+| ---- | ----------- |
+| X position | Unsigned short (2 bytes) |
+| Y position | Unsigned short (2 bytes) |
+| Number of nodes | Unsigned short (2 bytes) |
+| Nodes offset? | Integer (4 bytes) |
+
+
+# GSAC Section
+The GSAC section contains a list of the Gem Sacks in the level.
+
+GSAC section header:
+| Data | Type/Length |
+| ---- | ----------- |
+| Section marker "GSAC" | 4-character string |
+| Number of sacks | Unsigned int (4 bytes) |
+
+## Per-Gem Sack data
+Following the GSAC header is the first individual Gem Sack item. Gem Sacks are formatted as follows:
+
+| Data | Type/Length |
+| ---- | ----------- |
+| X position | Unsigned short (2 bytes) |
+| Y position | Unsigned short (2 bytes) |
+| Flags | Unsigned short (2 bytes) |
+
+## Gem Sack flags
+At present, there aren't any flag values for Gem Sacks.
