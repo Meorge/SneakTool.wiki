@@ -78,6 +78,13 @@ Following the PTRL header is the first individual guard item. Guard items are fo
 | Number of nodes | Unsigned short (2 bytes) |
 | Nodes offset? | Integer (4 bytes) |
 
+### Guard Node data
+
+| Data | Type/Length |
+| ---- | ----------- |
+| X position | Unsigned short (2 bytes) |
+| Y position | Unsigned short (2 bytes) |
+
 
 # GSAC Section
 The GSAC section contains a list of the Gem Sacks in the level.
