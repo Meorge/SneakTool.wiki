@@ -70,6 +70,7 @@ PTRL section header:
 
 ## Per-Guard data
 Following the PTRL header is the first individual guard item. Guard items are formatted as follows:
+
 | Data | Type/Length |
 | ---- | ----------- |
 | X position | Unsigned short (2 bytes) |
@@ -82,6 +83,7 @@ Following the PTRL header is the first individual guard item. Guard items are fo
 The GSAC section contains a list of the Gem Sacks in the level.
 
 GSAC section header:
+
 | Data | Type/Length |
 | ---- | ----------- |
 | Section marker "GSAC" | 4-character string |
