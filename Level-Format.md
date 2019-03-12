@@ -14,6 +14,8 @@ Sneaksters and SneakTool use a custom file format for storing level information.
 | Offset of GSAC section | Unsigned int (4 bytes) |
 | Length of GSAC section | Unsigned int (4 bytes) |
 
+All offsets here are relative to the start of the file.
+
 # TILE Section
 The TILE section contains a list of all of the tiles (or rooms) in the level.
 
@@ -76,7 +78,7 @@ Following the PTRL header is the first individual guard item. Guard items are fo
 | X position | Unsigned short (2 bytes) |
 | Y position | Unsigned short (2 bytes) |
 | Number of nodes | Unsigned short (2 bytes) |
-| Nodes offset? | Integer (4 bytes) |
+| Offset of nodes (relative to start of Guard) | Integer (4 bytes) |
 
 ### Guard Node data
 
