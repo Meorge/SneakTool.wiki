@@ -109,3 +109,13 @@ Following the GSAC header is the first individual Gem Sack item. Gem Sacks are f
 
 ## Gem Sack flags
 At present, there aren't any flag values for Gem Sacks.
+
+
+# SPWN Section
+The SPWN section contains the X and Y coordinates of the Thieves' initial spawn points.
+
+| Data | Type/Length |
+| ---- | ----------- |
+| Section marker "SPWN" | 4-character string |
+| X position | Unsigned short (2 bytes) |
+| Y position | Unsigned short (2 bytes) |
