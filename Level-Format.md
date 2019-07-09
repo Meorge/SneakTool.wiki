@@ -13,6 +13,7 @@ Sneaksters and SneakTool use a custom file format for storing level information.
 | Length of PTRL section | Unsigned int (4 bytes) |
 | Offset of GSAC section | Unsigned int (4 bytes) |
 | Length of GSAC section | Unsigned int (4 bytes) |
+| Offset of SPWN section | Unsigned int (4 bytes) |
 
 All offsets here are relative to the start of the file.
 
