@@ -36,7 +36,15 @@ Following the TILE header is the first individual tile item. Tile items are form
 | Y position | Unsigned short (2 bytes) |
 | Flags | Unsigned short (2 bytes) |
 
-TODO: Write more about flags
+### Room flags
+| Bit | Data |
+| 0 (least significant) | |
+| 0 (least significant) | |
+| 0 (least significant) | |
+| 0 (least significant) | |
+| 0 (least significant) | |
+| 0 (least significant) | |
+
 
 # GEMS Section
 The GEMS section contains a list of all of the gemstones in the level.
@@ -113,10 +121,12 @@ At present, there aren't any flag values for Gem Sacks.
 
 
 # SPWN Section
-The SPWN section contains the X and Y coordinates of the Thieves' initial spawn points.
+The SPWN section contains the X and Y coordinates of the Thieves' initial spawn points, as well as the exit manhole.
 
 | Data | Type/Length |
 | ---- | ----------- |
 | Section marker "SPWN" | 4-character string |
-| X position | Unsigned short (2 bytes) |
-| Y position | Unsigned short (2 bytes) |
+| X position of spawn point | Unsigned short (2 bytes) |
+| Y position of spawn point | Unsigned short (2 bytes) |
+| X position of exit manhole | Unsigned short (2 bytes) |
+| Y position of exit manhole | Unsigned short (2 bytes) |
