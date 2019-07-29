@@ -37,7 +37,9 @@ Following the TILE header is the first individual tile item. Tile items are form
 | Flags | Unsigned short (2 bytes) |
 
 ### Room flags
+
 | Bit | Data |
+| ---- | ----------- |
 | 0 (least significant) | Top wall |
 | 1 | Right wall |
 | 2 | Bottom wall |
