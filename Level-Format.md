@@ -38,12 +38,14 @@ Following the TILE header is the first individual tile item. Tile items are form
 
 ### Room flags
 | Bit | Data |
-| 0 (least significant) | |
-| 0 (least significant) | |
-| 0 (least significant) | |
-| 0 (least significant) | |
-| 0 (least significant) | |
-| 0 (least significant) | |
+| 0 (least significant) | Top wall |
+| 1 | Right wall |
+| 2 | Bottom wall |
+| 3 | Left wall |
+| 4 | Top door |
+| 5 | Right door |
+| 6 | Bottom door |
+| 7 (most significant) | Left door |
 
 
 # GEMS Section
