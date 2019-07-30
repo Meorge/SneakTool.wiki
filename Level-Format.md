@@ -13,6 +13,8 @@ Sneaksters and SneakTool use a custom file format for storing level information.
 | Length of PTRL section | Unsigned int (4 bytes) |
 | Offset of GSAC section | Unsigned int (4 bytes) |
 | Length of GSAC section | Unsigned int (4 bytes) |
+| Offset of BEAC section | Unsigned int (4 bytes) |
+| Length of BEAC section | Unsigned int (4 bytes) |
 | Offset of SPWN section | Unsigned int (4 bytes) |
 
 All offsets here are relative to the start of the file.
@@ -123,6 +125,24 @@ Following the GSAC header is the first individual Gem Sack item. Gem Sacks are f
 ## Gem Sack flags
 At present, there aren't any flag values for Gem Sacks.
 
+# BEAC Section
+The BEAC section contains a list of the Visibility Beacons in the level.
+
+GSAC section header:
+
+| Data | Type/Length |
+| ---- | ----------- |
+| Section marker "BEAC" | 4-character string |
+| Number of beacons | Unsigned int (4 bytes) |
+
+## Per-Beacon data
+Following the BEAC header is the first individual Beacon item. Beacons are formatted as follows:
+
+| Data | Type/Length |
+| ---- | ----------- |
+| X position | Unsigned short (2 bytes) |
+| Y position | Unsigned short (2 bytes) |
+| Radius | Unsigned short (2 bytes) |
 
 # SPWN Section
 The SPWN section contains the X and Y coordinates of the Thieves' initial spawn points, as well as the exit manhole.
