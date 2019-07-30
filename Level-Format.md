@@ -128,7 +128,7 @@ At present, there aren't any flag values for Gem Sacks.
 # BEAC Section
 The BEAC section contains a list of the Visibility Beacons in the level.
 
-GSAC section header:
+BEAC section header:
 
 | Data | Type/Length |
 | ---- | ----------- |
