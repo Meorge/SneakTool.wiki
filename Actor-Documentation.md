@@ -43,6 +43,7 @@ No data or settings.
 Guards patrol a given area defined by a node-set. When a Thief crosses their line of vision, they begin to pursue the Thief. If they catch the Thief... we haven't programmed that in yet.
 
 | Bits | Data | Type/Length |
+| ---- | ---- | ----------- |
 | 0-15 | Node-set ID | Unsigned short (2 bytes) |
 | 16-63 | Unused | n/a |
 
@@ -51,6 +52,7 @@ Guards patrol a given area defined by a node-set. When a Thief crosses their lin
 Security Cameras watch a given area and alert all Guards if they spot a Thief.
 
 | Bits | Data | Type/Length |
+| ---- | ---- | ----------- |
 | 0-7 | Initial rotation | Unsigned char (1 byte) |
 | 8-15 | Rotation speed | Unsigned char (1 byte) |
 | 16-63 | Unused | n/a |
@@ -60,7 +62,7 @@ Security Cameras watch a given area and alert all Guards if they spot a Thief.
 Trap Tiles will alert all Guards in the area if a Thief steps on them. They cannot be disabled by the Eyes in the Sky.
 
 | Bits | Data | Type/Length |
+| ---- | ---- | ----------- |
 | 0-15 | Width | Unsigned short (2 bytes) |
 | 16-31 | Height | Unsigned short (2 bytes) |
 | 32-63 | Unused | n/a |
-
