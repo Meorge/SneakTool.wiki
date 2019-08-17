@@ -49,6 +49,7 @@ Guards patrol a given area defined by a node-set. When a Thief crosses their lin
 
 ## 6 - Security Camera
 **UNIMPLEMENTED**
+
 Security Cameras watch a given area and alert all Guards if they spot a Thief.
 
 | Bits | Data | Type/Length |
@@ -59,6 +60,7 @@ Security Cameras watch a given area and alert all Guards if they spot a Thief.
 
 ## 7 - Trap Tile
 **UNIMPLEMENTED**
+
 Trap Tiles will alert all Guards in the area if a Thief steps on them. They cannot be disabled by the Eyes in the Sky.
 
 | Bits | Data | Type/Length |
