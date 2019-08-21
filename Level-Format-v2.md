@@ -88,3 +88,26 @@ Following the "Number of node sets" data, the offsets of each of the node-sets a
 | X position | Unsigned short (2 bytes) |
 | Y position | Unsigned short (2 bytes) |
 | Flags | Unsigned short (2 bytes) |
+
+
+# Less Bad NODE Section
+This version of the NODE section is designed to be less bad.
+
+## NODE Section header
+| Data | Type/Length |
+| ---- | ----------- |
+| Section marker "NODE" | 4-character string |
+| Number of node sets | Unsigned int (4 bytes) |
+
+## Per-Node-Set data
+| Data | Type/Length |
+| ---- | ----------- |
+| Length | Unsigned short (2 bytes) |
+| Nodes | Node data (Length x 6 bytes) |
+
+### Per-Node data
+| Data | Type/Length |
+| ---- | ----------- |
+| X position | Unsigned short (2 bytes) |
+| Y position | Unsigned short (2 bytes) |
+| Flags | Unsigned short (2 bytes) |
