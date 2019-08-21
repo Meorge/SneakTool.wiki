@@ -71,27 +71,7 @@ Following the ACTR section header is the first actor item. Actor items are forma
 Read the Actor Documentation for more info on how each actor works individually.
 
 # NODE Section
-The NODE section contains a list of the node-sets used by actors in the level (especially guards).
-
-## NODE Section header
-| Data | Type/Length |
-| ---- | ----------- |
-| Section marker "NODE" | 4-character string |
-| Number of node sets | Unsigned int (4 bytes) |
-| Offset of node set #n | Unsigned short (2 bytes) * n |
-
-Following the "Number of node sets" data, the offsets of each of the node-sets as unsigned shorts will be laid out as an array.
- 
-## Per-node-set data
-| Data | Type/Length |
-| ---- | ----------- |
-| X position | Unsigned short (2 bytes) |
-| Y position | Unsigned short (2 bytes) |
-| Flags | Unsigned short (2 bytes) |
-
-
-# Less Bad NODE Section
-This version of the NODE section is designed to be less bad.
+The NODE section contains node set data, used for guard paths (and maybe other things too).
 
 ## NODE Section header
 | Data | Type/Length |
