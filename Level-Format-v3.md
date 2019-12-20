@@ -13,6 +13,7 @@ Sneaksters and SneakTool use a custom file format for storing level information.
 | Length of NODE section | Unsigned int (4 bytes) |
 | Offset of NAME section | Unsigned int (4 bytes) |
 | Length of NAME section | Unsigned int (4 bytes) |
+
 All offsets here are relative to the start of the file.
 
 # TILE Section
@@ -95,7 +96,7 @@ The NODE section contains node set data, used for guard paths (and maybe other t
 
 
 # NAME Section
-The NAME section contains the level's translated name.
+The NAME section contains the level's name, translated into multiple languages.
 
 ## NAME Section header
 | Data | Type/Length |
