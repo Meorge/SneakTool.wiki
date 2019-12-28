@@ -9,7 +9,8 @@
 | 5 | [Guard](#5---Guard) |
 | 6 | [Security Camera](#6---Security-Camera) |
 | 7 | [Step Switch](#7---Step-Switch) |
-| 8 | [Rotating Room](#8---Rotating-Room) |
+| 8 | [Cage] (#8---Cage) |
+| 9 | [Rotating Room](#9---Rotating-Room) |
 
 
 # Actors
@@ -75,7 +76,18 @@ If bit 32 is true, then the Step Switch will only set the Target Event to `true`
 | 32 | Needs Constant Pressure | Boolean |
 | 33-63 | Unused | n/a |
 
-## 8 - Rotating Room
+## 8 - Cage
+**UNIMPLEMENTED**
+
+Cages will reflect the state of their Trigger Event. They can be initialized either raised or lowered.
+
+| Bits | Data | Type/Length |
+| ---- | ---- | ----------- |
+| 0-15 | Trigger Event ID | Unsigned short (2 bytes) |
+| 16 | Start lowered | Boolean |
+| 17-63 | Unused | n/a |
+
+## 9 - Rotating Room
 **UNIMPLEMENTED**
 
 Rotating Rooms take up a space of 3 tiles by 3 tiles. They can be rotated either by the Eyes or via the Trigger Event.
