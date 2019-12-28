@@ -9,7 +9,7 @@
 | 5 | [Guard](#5---Guard) |
 | 6 | [Security Camera](#6---Security-Camera) |
 | 7 | [Step Switch](#7---Step-Switch) |
-| 8 | [Cage] (#8---Cage) |
+| 8 | [Cage](#8---Cage) |
 | 9 | [Rotating Room](#9---Rotating-Room) |
 
 
